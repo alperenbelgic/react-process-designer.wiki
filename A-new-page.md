@@ -1,0 +1,1 @@
+wondering how to add links to pages on the side bar, and organize the navigation
